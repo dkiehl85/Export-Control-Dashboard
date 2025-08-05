@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# PDF or report outputs
+*.pdf
+*.csv
+*.xlsx
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode / PyCharm / JetBrains IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Ollama model cache (if you ever map this)
+ollama/
+
+# Streamlit specific
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Python environment files
+*.egg-info/
+*.egg
+*.pyd
+
+# Compiled binary artifacts
+*.so
+*.dll
+*.dylib
+
+# Test coverage files
+htmlcov/
+.tox/
+coverage.xml
+.cache/
+.nox/
+
+# Build artifacts
+build/
+dist/
+*.spec
